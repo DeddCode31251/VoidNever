@@ -9,7 +9,7 @@ and manage roles and levels.
 
 
 # Author
-Deadcode
+Mark Richard
 
 # License 
 MIT
